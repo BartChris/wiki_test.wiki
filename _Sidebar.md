@@ -1,3 +1,8 @@
-# Allgemeines
-## Allgemeines 2
-### Allgemeines 3
+## **Navigation**
+- [Home](Home)
+- **Getting Started**
+  - [Installation](Installation)
+  - [Configuration](Configuration)
+- **Features**
+  - [Feature A](Feature-A)
+  - [Feature B](Feature-B)
