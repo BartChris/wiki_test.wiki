@@ -4,7 +4,7 @@
   - [Installation](Installation)
     - [Windows](Windows)
     - [Linux](Linux)
-    - [Long Title](Title)
+    - [A very long title](Title)
   - [Configuration](Configuration)
 - **Features**
   - [Feature A](Feature-A)
