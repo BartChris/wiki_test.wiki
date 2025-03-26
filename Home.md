@@ -7,7 +7,7 @@ Here you'll find everything you need to get started, configure, and make the mos
 
 <table>
   <tr>
-    <td valign="top" width="33%">
+    <td valign="top" width="50%" style="padding-right: 30px;">
 
 ### 🚀 Getting Started
 
@@ -17,8 +17,16 @@ Here you'll find everything you need to get started, configure, and make the mos
 - [Configuration](Configuration)  
 - [First Steps](First-Steps)
 
+### 🛠 Resources
+
+- [FAQ](FAQ)  
+- [Troubleshooting](Troubleshooting)  
+- [Changelog](Changelog)  
+- [API Reference](API-Reference)  
+- [License](License)
+
 </td>
-<td valign="top" width="33%">
+<td valign="top" width="50%" style="padding-left: 30px;">
 
 ### ✨ Features
 
@@ -27,13 +35,18 @@ Here you'll find everything you need to get started, configure, and make the mos
 - [Advanced Usage](Advanced-Usage)  
 - [Integrations](Integrations)
 
+### 👥 Community & Contribution
+
+- [Contributing](Contributing)  
+- [Code of Conduct](Code-of-Conduct)  
+- [Community Forum](https://discuss.example.com)
+
 </td>
-<td valign="top" width="33%">
+  </tr>
+</table>
 
-### 🛠 Resources
+---
 
-- [FAQ](FAQ)  
-- [Troubleshooting](Troubleshooting)  
-- [Changelog](Changelog)  
-- [API Reference](API-
-
+<p align="center">
+  ✨ Built with care by the Your Team ✨
+</p>
